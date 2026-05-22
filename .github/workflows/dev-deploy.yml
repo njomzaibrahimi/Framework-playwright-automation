@@ -1,0 +1,25 @@
+name: Build and deploy dev after code check
+
+on:
+  push:
+    branches:
+      - dev
+
+jobs:
+  analyze:
+    uses: ./.github/workflows/workflow-code-check.yml
+
+  e2e-tests:
+    needs: analyze
+    uses: ./.github/workflows/playwright.yml
+
+  build-and-deploy:
+    if: false
+    name: Build and deploy
+    uses: ./.github/workflows/workflow-spa-deploy.yml
+    with:
+      STAGE: dev
+      ENVIRONMENT: development
+    secrets:
+      AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
+      AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}

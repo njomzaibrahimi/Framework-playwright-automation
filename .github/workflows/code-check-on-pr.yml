@@ -1,0 +1,13 @@
+name: Code check on PR to production
+
+on:
+  pull_request:
+    types: [edited, opened, reopened, synchronize]
+
+jobs:
+  analyze:
+    uses: ./.github/workflows/workflow-code-check.yml
+
+  e2e-tests:
+    needs: analyze
+    uses: ./.github/workflows/playwright.yml

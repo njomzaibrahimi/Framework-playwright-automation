@@ -1,0 +1,29 @@
+name: Check validity of the code
+
+on:
+  workflow_call:
+
+jobs:
+  code-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository code
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: ".nvmrc"
+          cache: yarn
+
+      - name: Install dependencies
+        run: yarn install --immutable
+
+      - name: Lint, Format, Typecheck
+        run: |
+          yarn lint
+          yarn format:check
+          yarn typecheck
+
+      - name: Test
+        run: yarn test

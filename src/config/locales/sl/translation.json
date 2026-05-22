@@ -1,0 +1,324 @@
+{
+  "appName": "FlowrSpot",
+  "appDescription": "Odkrijte rože v vaši bližini",
+  "shared": {
+    "languages": {
+      "slovenian": "Slovenščina",
+      "english": "Angleščina"
+    },
+    "loadingState": {
+      "text": "Nalaganje..."
+    },
+    "errorState": {
+      "retryBtn": "Poskusite znova"
+    },
+    "notFound": {
+      "head": {
+        "title": "Stran ni najdena",
+        "description": "Stran, ki jo iščete, ne obstaja."
+      },
+      "heading": "Stran ni najdena",
+      "subheading": "Stran, ki jo iščete, ne obstaja.",
+      "homeBtn": "Pojdi domov"
+    },
+    "errorFallback": {
+      "heading": "Nekaj je šlo narobe",
+      "subheading": "Napaka: {{error}}",
+      "retryBtn": "Poskusi ponovno"
+    },
+    "sharedErrors": {
+      "dataValidation": "Pri preverjanju podatkov je prišlo do napake",
+      "internalError": "Prišlo je do notranje napake. ",
+      "networkError": "Prišlo je do napake v omrežju. ",
+      "canceledError": "Zahteva je bila preklicana.",
+      "unknownError": "Prišlo je do neznane napake. "
+    },
+    "theme": {
+      "toggle": "Preklopi temo"
+    },
+    "pagination": {
+      "loadMore": "Naloži več"
+    }
+  },
+  "ui": {
+    "openAlt": "Odpri",
+    "closeAlt": "Zapri",
+    "clearAlt": "Sprazni",
+    "select": {
+      "selectAll": "Izberi vse",
+      "clearSelection": "Sprazni",
+      "allOption": "Vse",
+      "search": "Išči",
+      "clearSearch": "Sprazni iskanje"
+    },
+    "datePicker": {
+      "today": "Danes",
+      "clear": "Sprazni",
+      "save": "Shrani",
+      "presets": {
+        "thisWeek": "Ta teden",
+        "lastWeek": "Prejšnji teden",
+        "thisAndLastWeek": "Ta in prejšnji teden",
+        "thisMonth": "Ta mesec",
+        "thisAndLastMonth": "Ta in prejšnji mesec",
+        "thisYear": "Ta leto",
+        "lastYear": "Prejšnje leto",
+        "thisAndLastYear": "Ta in prejšnje leto",
+        "soFar": "Od začetka"
+      },
+      "errors": {
+        "endDateBeforeStart": "Datum konca ne more biti pred datumom začetka"
+      }
+    },
+    "modal": {
+      "closeBtn": "Zapri"
+    },
+    "autocomplete": {
+      "createNewBtn": "Ustvari"
+    },
+    "password": {
+      "reveal": "Prikaži geslo",
+      "hide": "Skrij geslo"
+    },
+    "textEditor": {
+      "textStyle": {
+        "label": "Vrsta besedila",
+        "normal": "Normalni tekst",
+        "heading1": "Naslov 1",
+        "heading2": "Naslov 2",
+        "heading3": "Naslov 3",
+        "heading4": "Naslov 4",
+        "heading5": "Naslov 5",
+        "heading6": "Naslov 6"
+      },
+      "marks": {
+        "bold": "Krepko",
+        "italic": "Poševno",
+        "underline": "Podčrtano",
+        "strikethrough": "Prečrtano"
+      },
+      "textAlign": {
+        "label": "Poravnava besedila",
+        "left": "Levo",
+        "center": "Sredina",
+        "right": "Desno",
+        "justify": "Obojestransko"
+      },
+      "link": {
+        "label": "Povezava",
+        "apply": "Ustvari",
+        "remove": "Odstrani",
+        "urlLabel": "URL",
+        "urlPlaceholder": "Vnesite URL"
+      }
+    }
+  },
+  "zodErrors": {
+    "required": "Obvezno",
+    "invalid": "Neveljavno",
+    "string": {
+      "includes": "Mora vključevati \"{{text}}\"",
+      "startsWith": "Se mora začeti z \"{{text}}\"",
+      "endsWith": "Se mora končati z \"{{text}}\"",
+      "constraint": "Neveljaven {{text}}",
+      "contains": "Mora vsebovati natančno {{count}} znak(ov)",
+      "containsAtLeast": "Mora vsebovati vsaj {{count}} znak(ov)",
+      "containsOver": "Mora vsebovati več kot {{count}} znak(ov)",
+      "containsAtMost": "Mora vsebovati največ {{count}} znak(ov)",
+      "containsUnder": "Mora vsebovati manj kot {{count}} znak(ov)"
+    },
+    "array": {
+      "contains": "Polje mora vsebovati natančno {{count}} element(ov)",
+      "containsAtLeast": "Polje mora vsebovati vsaj {{count}} element(ov)",
+      "containsMoreThan": "Polje mora vsebovati več kot {{count}} element(ov)",
+      "containsAtMost": "Polje mora vsebovati največ {{count}} element(ov)",
+      "containsLessThan": "Polje mora vsebovati manj kot {{count}} element(ov)"
+    },
+    "number": {
+      "exact": "Število mora biti natančno enako {{number}}",
+      "greaterThanOrEqual": "Število mora biti večje ali enako {{number}}",
+      "greaterThan": "Število mora biti večje od {{number}}",
+      "over": "Število mora biti nad {{number}}",
+      "lessThanOrEqual": "Število mora biti manjše ali enako {{number}}",
+      "lessThan": "Število mora biti manjše od {{number}}",
+      "multipleOf": "Število mora biti večkratnik števila {{multipleOf}}"
+    },
+    "date": {
+      "invalid": "Neveljaven datum",
+      "exact": "Datum mora biti natančno enak {{date}}",
+      "greaterThanOrEqual": "Datum mora biti večji ali enak {{date}}",
+      "greaterThan": "Datum mora biti večji od {{date}}",
+      "smallerThanOrEqual": "Datum mora biti manjši ali enak {{date}}",
+      "smallerThan": "Datum mora biti manjši od {{date}}"
+    }
+  },
+  "home": {
+    "hero": {
+      "heading": "Odkrijte rože v vaši bližini",
+      "subheading_one": "Raziščite med več kot <0>{{count}}</0> rožo",
+      "subheading_two": "Raziščite med več kot <0>{{count}}</0> rožama",
+      "subheading_few": "Raziščite med več kot <0>{{count}}</0> rožami",
+      "subheading_other": "Raziščite med več kot <0>{{count}}</0> rožami"
+    }
+  },
+  "auth": {
+    "shared": {
+      "email": {
+        "label": "Email naslov",
+        "invalid": "Vnesite veljaven elektronski naslov",
+        "required": "E-poštni naslov je obvezen"
+      },
+      "password": {
+        "label": "Geslo",
+        "weak": "Geslo je prešibko",
+        "required": "zahtevano je geslo"
+      },
+      "socials": {
+        "google": "Nadaljujte z Googlom",
+        "facebook": "Nadaljujte s Facebookom",
+        "amazon": "Nadaljujte z Amazonom",
+        "apple": "Nadaljujte z Appleom"
+      }
+    },
+    "register": {
+      "head": {
+        "title": "Registrirajte se",
+        "description": "Ustvari nov račun"
+      },
+      "title": "Ustvari račun",
+      "firstName": {
+        "label": "Ime",
+        "required": "Ime je obvezno"
+      },
+      "fullName": {
+        "label": "Polno ime",
+        "required": "Potrebno je polno ime"
+      },
+      "lastName": {
+        "label": "Priimek",
+        "required": "Priimek je obvezen"
+      },
+      "dateOfBirth": {
+        "label": "Datum rojstva",
+        "required": "Datum rojstva je obvezen",
+        "tooOld": "Datum rojstva ne more biti tako star",
+        "inFuture": "Datum rojstva ne more biti v prihodnosti"
+      },
+      "emailExists": "Email že obstaja",
+      "submitBtn": "Ustvari račun",
+      "successToast": "Uspešno ste ustvarili račun!"
+    },
+    "login": {
+      "head": {
+        "title": "Vpiši se",
+        "description": "Prijavite se v svoj račun"
+      },
+      "title": "Dobrodošel nazaj",
+      "submitBtn": "Vpiši se",
+      "invalidCredentials": "Neveljaven e-poštni naslov/geslo",
+      "confirmAccount": "Kliknite tukaj, da potrdite svoj račun",
+      "notConfirmed": "Vaš račun ni potrjen",
+      "successToast": "Uspešno ste se prijavili!"
+    },
+    "forgotPassword": {
+      "head": {
+        "title": "Ste pozabili geslo",
+        "description": "Ste pozabili geslo?"
+      },
+      "link": "Ste pozabili geslo?",
+      "invalidCode": "Neveljavna koda za preverjanje",
+      "title": "Ste pozabili geslo?",
+      "description": "Vnesite svoj e-poštni naslov in poslali vam bomo kodo za ponastavitev gesla.",
+      "successToast": "Poslali smo vam kodo za ponastavitev gesla.",
+      "submitBtn": "Pošlji kodo"
+    },
+    "resetPassword": {
+      "head": {
+        "title": "Ponastavitev gesla",
+        "description": "Ponastavi geslo"
+      },
+      "title": "Ponastavi geslo",
+      "description": "Vnesite kodo, ki ste jo prejeli v e-poštnem sporočilu, in novo geslo, da ponastavite geslo.",
+      "noEmailLink": "Nisem prejel e-pošte",
+      "code": {
+        "label": "Koda",
+        "invalid": "Neveljavna koda za preverjanje. ",
+        "sixCharacters": "Koda mora biti dolga 6 znakov",
+        "required": "Koda je obvezna"
+      },
+      "newPassword": {
+        "label": "novo geslo"
+      },
+      "submitBtn": "Ponastavitev gesla",
+      "successToast": "Uspešno ste ponastavili geslo!"
+    },
+    "confirm": {
+      "head": {
+        "title": "Potrdite račun",
+        "description": "Potrdite svoj račun"
+      },
+      "title": "Poslali smo vam kodo. ",
+      "success": "Vaš račun je preverjen. ",
+      "resend": {
+        "btn": "Ponovno pošlji kodo",
+        "success": "Poslali smo vam kodo.",
+        "error": "Napaka pri ponovnem pošiljanju kode, poskusite znova."
+      },
+      "code": {
+        "label": "Koda",
+        "required": "Koda je obvezna"
+      },
+      "submitBtn": "Potrdi"
+    }
+  },
+  "navbar": {
+    "links": {
+      "flowers": "Rože",
+      "favorites": "Priljubljene",
+      "fileUpload": "Nalaganje datoteke"
+    },
+    "auth": {
+      "login": "Vpiši se",
+      "register": "Nov račun"
+    },
+    "languageSwitcher": {
+      "open": "Odpri preklopnik jezikov",
+      "title": "Spremeni jezik",
+      "label": "Izberite jezik"
+    }
+  },
+  "profile": {
+    "head": {
+      "title": "Profil",
+      "description": "Tvoj profil"
+    },
+    "fullName": "Polno ime",
+    "logoutBtn": "Odjava",
+    "showProfilePictureBtn": "Prikaži sliko profila",
+    "sightings_one": "{{count}} opazovanje",
+    "sightings_two": "{{count}} opazovanja",
+    "sightings_few": "{{count}} opazovanja",
+    "sightings_other": "{{count}} opazovanj"
+  },
+  "flower": {
+    "sightings_one": "{{count}} opazovanje",
+    "sightings_two": "{{count}} opazovanja",
+    "sightings_few": "{{count}} opazovanja",
+    "sightings_other": "{{count}} opazovanj"
+  },
+  "fileUpload": {
+    "head": {
+      "title": "Nalaganje datoteke",
+      "description": "Naložite datoteko"
+    },
+    "heading": "Predstavitev nalaganja datotek",
+    "label": "Izberite svojo datoteko",
+    "uploadBtn": "Naložite svojo datoteko",
+    "cancelBtn": "Prekliči nalaganje",
+    "progress": "Nalaganje v teku {{progress}}%",
+    "error": "Napaka pri nalaganju: {{error}}",
+    "success": "Nalaganje uspešno!",
+    "viewFile": "Oglejte si datoteko",
+    "debugStateHeading": "[Odpravljanje napak] Stanje programa za nalaganje"
+  }
+}

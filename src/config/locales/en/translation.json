@@ -1,0 +1,321 @@
+{
+  "appName": "FlowrSpot",
+  "appDescription": "Discover flowers near you",
+  "shared": {
+    "languages": {
+      "slovenian": "Slovenian",
+      "english": "English"
+    },
+    "loadingState": {
+      "text": "Loading..."
+    },
+    "errorState": {
+      "retryBtn": "Retry"
+    },
+    "notFound": {
+      "head": {
+        "title": "Page not found",
+        "description": "The page you are looking for doesn't exist."
+      },
+      "heading": "Page not found",
+      "subheading": "The page you are looking for doesn't exist.",
+      "homeBtn": "Go to home"
+    },
+    "errorFallback": {
+      "heading": "Something went wrong",
+      "subheading": "Error: {{error}}",
+      "retryBtn": "Try again"
+    },
+    "sharedErrors": {
+      "dataValidation": "An error occurred while validating the data",
+      "internalError": "An internal error occurred. This is most likely a bug on our end. Please try again later.",
+      "networkError": "A network error occurred. Are you connected to the internet?",
+      "canceledError": "The request was canceled.",
+      "unknownError": "An unknown error occurred. Please try again later."
+    },
+    "theme": {
+      "toggle": "Toggle theme"
+    },
+    "pagination": {
+      "loadMore": "Load more"
+    }
+  },
+  "ui": {
+    "openAlt": "Open",
+    "closeAlt": "Close",
+    "clearAlt": "Clear",
+    "select": {
+      "selectAll": "Select all",
+      "clearSelection": "Clear",
+      "allOption": "All",
+      "search": "Search",
+      "clearSearch": "Clear search"
+    },
+    "datePicker": {
+      "today": "Today",
+      "clear": "Clear",
+      "save": "Save",
+      "presets": {
+        "thisWeek": "This week",
+        "lastWeek": "Last week",
+        "thisAndLastWeek": "This & Last week",
+        "thisMonth": "This month",
+        "thisAndLastMonth": "This & Last month",
+        "thisYear": "This year",
+        "lastYear": "Last year",
+        "thisAndLastYear": "This & Last year",
+        "soFar": "So far"
+      },
+      "errors": {
+        "endDateBeforeStart": "End date cannot be before start date"
+      }
+    },
+    "modal": {
+      "closeBtn": "Close"
+    },
+    "autocomplete": {
+      "createNewBtn": "Create"
+    },
+    "password": {
+      "reveal": "Reveal password",
+      "hide": "Hide password"
+    },
+    "textEditor": {
+      "textStyle": {
+        "label": "Text style",
+        "normal": "Normal text",
+        "heading1": "Heading 1",
+        "heading2": "Heading 2",
+        "heading3": "Heading 3",
+        "heading4": "Heading 4",
+        "heading5": "Heading 5",
+        "heading6": "Heading 6"
+      },
+      "marks": {
+        "bold": "Bold",
+        "italic": "Italic",
+        "underline": "Underline",
+        "strikethrough": "Strikethrough"
+      },
+      "textAlign": {
+        "label": "Text align",
+        "left": "Left",
+        "center": "Center",
+        "right": "Right",
+        "justify": "Justify"
+      },
+      "link": {
+        "label": "Hyperlink",
+        "apply": "Apply",
+        "remove": "Remove",
+        "urlLabel": "URL",
+        "urlPlaceholder": "Enter the URL"
+      }
+    },
+    "tag": {
+      "dismiss": "Dismiss"
+    }
+  },
+  "zodErrors": {
+    "required": "Required",
+    "invalid": "Invalid",
+    "string": {
+      "includes": "Must include \"{{text}}\"",
+      "startsWith": "Must start with \"{{text}}\"",
+      "endsWith": "Must end with \"{{text}}\"",
+      "constraint": "Invalid {{text}}",
+      "contains": "Must contain exactly {{count}} character(s)",
+      "containsAtLeast": "Must contain at least {{count}} character(s)",
+      "containsOver": "Must contain over {{count}} character(s)",
+      "containsAtMost": "Must contain at most {{count}} character(s)",
+      "containsUnder": "Must contain under {{count}} character(s)"
+    },
+    "array": {
+      "contains": "Array must contain exactly {{count}} element(s)",
+      "containsAtLeast": "Array must contain at least {{count}} element(s)",
+      "containsMoreThan": "Array must contain more than {{count}} element(s)",
+      "containsAtMost": "Array must contain at most {{count}} element(s)",
+      "containsLessThan": "Array must contain less than {{count}} element(s)"
+    },
+    "number": {
+      "exact": "Number must be exactly equal to {{number}}",
+      "greaterThanOrEqual": "Number must be greater than or equal to {{number}}",
+      "greaterThan": "Number must be greater than {{number}}",
+      "over": "Number must be over {{number}}",
+      "lessThanOrEqual": "Number must be less than or equal to {{number}}",
+      "lessThan": "Number must be less than {{number}}",
+      "multipleOf": "Number must be a multiple of {{multipleOf}}"
+    },
+    "date": {
+      "invalid": "Invalid date",
+      "exact": "Date must be exactly equal to {{date}}",
+      "greaterThanOrEqual": "Date must be greater than or equal to {{date}}",
+      "greaterThan": "Date must be greater than {{date}}",
+      "smallerThanOrEqual": "Date must be smaller than or equal to {{date}}",
+      "smallerThan": "Date must be smaller than {{date}}"
+    }
+  },
+  "home": {
+    "hero": {
+      "heading": "Discover flowers near you",
+      "subheading_one": "Explore between more than <0>{{count}}</0> flower",
+      "subheading_other": "Explore between more than <0>{{count}}</0> flowers"
+    }
+  },
+  "auth": {
+    "shared": {
+      "email": {
+        "label": "Email Address",
+        "invalid": "Please enter a valid email address",
+        "required": "Email address is required"
+      },
+      "password": {
+        "label": "Password",
+        "weak": "Password is too weak",
+        "required": "Password is required"
+      },
+      "socials": {
+        "google": "Continue with Google",
+        "facebook": "Continue with Facebook",
+        "amazon": "Continue with Amazon",
+        "apple": "Continue with Apple"
+      }
+    },
+    "register": {
+      "head": {
+        "title": "Register",
+        "description": "Create a new account"
+      },
+      "title": "Create an account",
+      "firstName": {
+        "label": "First Name",
+        "required": "First name is required"
+      },
+      "fullName": {
+        "label": "Full name",
+        "required": "Full name is required"
+      },
+      "lastName": {
+        "label": "Last Name",
+        "required": "Last name is required"
+      },
+      "dateOfBirth": {
+        "label": "Date of Birth",
+        "required": "Date of birth is required",
+        "tooOld": "Date of birth can't be that old",
+        "inFuture": "Date of birth can't be in the future"
+      },
+      "emailExists": "Email already exists",
+      "submitBtn": "Create Account",
+      "successToast": "You've successfully created an account!"
+    },
+    "login": {
+      "head": {
+        "title": "Login",
+        "description": "Login to your account"
+      },
+      "title": "Welcome back",
+      "submitBtn": "Log in",
+      "invalidCredentials": "Invalid email/password",
+      "confirmAccount": "Click here to confirm your account",
+      "notConfirmed": "Your account is not confirmed",
+      "successToast": "You've successfully logged in!"
+    },
+    "forgotPassword": {
+      "head": {
+        "title": "Forgot password",
+        "description": "Forgot your password?"
+      },
+      "link": "Forgot your password?",
+      "invalidCode": "Invalid verification code",
+      "title": "Forgot your password?",
+      "description": "Enter your email address and we'll send you a code to reset your password.",
+      "successToast": "We've sent you a code to reset your password.",
+      "submitBtn": "Send code"
+    },
+    "resetPassword": {
+      "head": {
+        "title": "Reset password",
+        "description": "Reset your password"
+      },
+      "title": "Reset your password",
+      "description": "Enter the code you've received in the email and your new password to reset your password.",
+      "noEmailLink": "I didn't receive an email",
+      "code": {
+        "label": "Code",
+        "invalid": "Invalid verification code. Please try again.",
+        "sixCharacters": "The code must be 6 characters long",
+        "required": "Code is required"
+      },
+      "newPassword": {
+        "label": "New Password"
+      },
+      "submitBtn": "Reset password",
+      "successToast": "You've successfully reset your password!"
+    },
+    "confirm": {
+      "head": {
+        "title": "Confirm account",
+        "description": "Confirm your account"
+      },
+      "title": "We've sent you a code. Please input it below.",
+      "success": "Your account has been verified. You can now log in.",
+      "resend": {
+        "btn": "Resend code",
+        "success": "We've resent you the code.",
+        "error": "Error resending the code, please try again."
+      },
+      "code": {
+        "label": "Code",
+        "required": "Code is required"
+      },
+      "submitBtn": "Confirm"
+    }
+  },
+  "navbar": {
+    "links": {
+      "flowers": "Flowers",
+      "favorites": "Favorites",
+      "fileUpload": "File Upload"
+    },
+    "auth": {
+      "login": "Login",
+      "register": "New Account"
+    },
+    "languageSwitcher": {
+      "open": "Open language switcher",
+      "title": "Change language",
+      "label": "Select a language"
+    }
+  },
+  "profile": {
+    "head": {
+      "title": "Profile",
+      "description": "Your profile"
+    },
+    "sightings_one": "{{count}} sighting",
+    "sightings_other": "{{count}} sightings",
+    "fullName": "Full Name",
+    "logoutBtn": "Logout",
+    "showProfilePictureBtn": "Show Profile Picture"
+  },
+  "flower": {
+    "sightings_one": "{{count}} sighting",
+    "sightings_other": "{{count}} sightings"
+  },
+  "fileUpload": {
+    "head": {
+      "title": "File Upload",
+      "description": "Upload a file"
+    },
+    "heading": "File upload demo",
+    "label": "Select your file",
+    "uploadBtn": "Upload your file",
+    "cancelBtn": "Cancel the upload",
+    "progress": "Upload in progress {{progress}}%",
+    "error": "Upload error: {{error}}",
+    "success": "Upload success!",
+    "viewFile": "View the file",
+    "debugStateHeading": "[Debug] Uploader state"
+  }
+}

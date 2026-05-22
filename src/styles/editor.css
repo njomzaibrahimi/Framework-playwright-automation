@@ -1,0 +1,47 @@
+.tiptap {
+  @apply font-primary;
+
+  h1 {
+    @apply font-secondary text-mobile-title-1 t:text-desktop-title-1;
+  }
+
+  h2 {
+    @apply font-secondary text-mobile-title-2 t:text-desktop-title-2;
+  }
+
+  h3 {
+    @apply font-secondary text-mobile-title-3 t:text-desktop-title-3;
+  }
+
+  h4 {
+    @apply font-secondary text-mobile-title-4 t:text-desktop-title-4;
+  }
+
+  h5 {
+    @apply font-secondary text-mobile-title-5 t:text-desktop-title-5;
+  }
+
+  h6 {
+    @apply font-secondary text-mobile-title-6 t:text-desktop-title-6;
+  }
+
+  ul {
+    @apply list-disc pl-8;
+  }
+
+  ol {
+    @apply list-decimal pl-8;
+  }
+
+  a {
+    @apply text-interactive-primary-idle underline;
+  }
+
+  p.is-editor-empty:first-child::before {
+    @apply text-text-default-tertiary;
+    content: attr(data-placeholder);
+    float: left;
+    height: 0;
+    pointer-events: none;
+  }
+}

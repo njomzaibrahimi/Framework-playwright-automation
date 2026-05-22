@@ -1,0 +1,38 @@
+STAGE: "local"
+NODE_ENV: "development"
+RENDERING: "spa"
+
+NEXT_IMAGE_REMOTE_PATTERNS: "picsum.photos" # just hostnames, separated by commas
+
+NEXT_PUBLIC_API_URL: "http://localhost:3001/api/"
+
+NEXT_PUBLIC_I18NEXT_DEBUG: "false"
+
+NEXT_PUBLIC_LOG_LEVEL: "trace"
+
+NEXT_PUBLIC_SENTRY_DSN: ""
+NEXT_PUBLIC_SENTRY_ENVIRONMENT: ${func:stage}
+NEXT_PUBLIC_SENTRY_TRACES_SAMPLE_RATE: "1.0"
+NEXT_PUBLIC_SENTRY_REPLAYS_SESSION_SAMPLE_RATE: "0.1"
+NEXT_PUBLIC_SENTRY_REPLAYS_ON_ERROR_SAMPLE_RATE: "1.0"
+
+NEXT_PUBLIC_AUTH_COGNITO_REGION: "eu-central-1"
+NEXT_PUBLIC_AUTH_COGNITO_USER_POOL_ID: "eu-central-1_g7GQ0aTWo"
+NEXT_PUBLIC_AUTH_COGNITO_USER_POOL_WEB_CLIENT_ID: "jt42ddn4frlmsr64a8cl0g5m3"
+NEXT_PUBLIC_AUTH_COGNITO_DOMAIN: "leon-testing-povio.auth.eu-central-1.amazoncognito.com"
+NEXT_PUBLIC_AUTH_COGNITO_COOKIE_EXPIRES: 365
+NEXT_PUBLIC_AUTH_COGNITO_SCOPE: "phone,email,profile,openid,aws.cognito.signin.user.admin"
+NEXT_PUBLIC_AUTH_COGNITO_DEBUG: "true"
+
+NEXT_PUBLIC_AUTH_AUTH0_DOMAIN: "dev-4zzufrdqjazstmb5.us.auth0.com"
+NEXT_PUBLIC_AUTH_AUTH0_CLIENT_ID: "OQTDpB4QeS9UlAhk6k7mxvwVsQYoyhP0"
+NEXT_PUBLIC_AUTH_AUTH0_AUDIENCE: "https://dev-4zzufrdqjazstmb5.us.auth0.com/api/v2/"
+
+NEXT_PUBLIC_AUTH_CUSTOM_JWT_REDIRECT_PATH: "/social-redirect" # social login prompt will redirect back to this path
+NEXT_PUBLIC_AUTH_LOGIN_REDIRECT_PATH: "/"
+NEXT_PUBLIC_AUTH_LOGOUT_REDIRECT_PATH: "/"
+
+NEXT_PUBLIC_AUTH_PROVIDER: "custom-jwt" # check AuthModels.Provider
+NEXT_PUBLIC_AUTH_METHOD: "on-site" # check AuthModels.Method
+
+NEXT_PUBLIC_GOOGLE_ANALYTICS_MEASUREMENT_ID: ""

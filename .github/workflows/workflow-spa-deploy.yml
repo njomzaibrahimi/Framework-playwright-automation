@@ -1,0 +1,53 @@
+name: Deploy SPA to S3 / CloudFront
+
+on:
+  workflow_call:
+    inputs:
+      ENVIRONMENT:
+        required: true
+        type: string
+      STAGE:
+        required: true
+        type: string
+    secrets:
+      AWS_ACCESS_KEY_ID:
+        required: true
+      AWS_SECRET_ACCESS_KEY:
+        required: true
+
+jobs:
+  build-and-deploy:
+    name: Build and deploy
+    timeout-minutes: 15
+    environment: ${{ inputs.ENVIRONMENT }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository code
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: ".nvmrc"
+          cache: yarn
+
+      - name: Install Dependencies
+        run: yarn install --immutable
+
+      - name: Prepare Stage
+        run: >-
+          AWS_ACCESS_KEY_ID=${{secrets.AWS_ACCESS_KEY_ID}}
+          AWS_SECRET_ACCESS_KEY=${{secrets.AWS_SECRET_ACCESS_KEY}}
+          yarn spa-deploy bootstrap --ci true --stage ${{ inputs.STAGE }} --release $GITHUB_SHA --verbose
+
+      - name: Build Next.js
+        run: yarn build
+
+      - name: Copy routes manifest
+        run: cp ./.next/routes-manifest.json ./out/routes-manifest.json
+
+      - name: Deploy to S3 and invalidate CloudFront
+        run: >-
+          AWS_ACCESS_KEY_ID=${{secrets.AWS_ACCESS_KEY_ID}}
+          AWS_SECRET_ACCESS_KEY=${{secrets.AWS_SECRET_ACCESS_KEY}}
+          yarn spa-deploy deploy --ci true --stage ${{ inputs.STAGE }} --release $GITHUB_SHA --verbose
